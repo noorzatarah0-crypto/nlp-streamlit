@@ -1,0 +1,7 @@
+tensorflow
+keras
+numpy
+pandas
+nltk
+streamlit
+h5py
